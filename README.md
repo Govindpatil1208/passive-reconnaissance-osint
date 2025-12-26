@@ -1,4 +1,4 @@
-# Day 1 – Passive Reconnaissance (OSINT)
+## Passive Reconnaissance (OSINT)
 
 ## Target
 testphp.vulnweb.com
@@ -17,3 +17,4 @@ with the server.
 ## Disclaimer
 This project was performed on a legal test application
 for educational purposes only.
+
